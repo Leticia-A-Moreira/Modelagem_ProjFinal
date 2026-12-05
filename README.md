@@ -12,7 +12,7 @@ integração com dados meteorológicos do Copernicus ERA5.
 |--------|------|------------------|-----------|
 | 1 | Letícia | Dados, Vídeo e YOLO | 3, 4, 6 |
 | 2 | Lucas | Super-resolução, SAM 2 e Temporal | 5, 7, 8 |
-| 3 | Vini | ERA5, Metadados e Relatório | 2, 9, 10 |
+| 3 | Vinicius | ERA5, Metadados e Relatório | 2, 9, 10 |
 
 ## Estrutura do repositório
 
