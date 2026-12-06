@@ -18,10 +18,14 @@ integração com dados meteorológicos do Copernicus ERA5.
 
 ```
 Modelagem_ProjFinal/
-├── dados/          # vídeos (ou links), frames, anotações e metadados
-├── notebooks/      # um notebook por pessoa
-├── resultados/     # CSVs, pesos do modelo, figuras e vídeos de saída
-├── relatorio/      # relatório final
-├── data.yaml       # configuração do dataset YOLO
-└── requirements.txt
+├── dados/
+│   ├── videos/                  # vídeos: oficial, treino/validação e negativo
+│   ├── metadados.json           # ficha do vídeo oficial (fonte, lat/lon, UTC)
+│   ├── inventario_quadros.csv   # lista dos frames extraídos
+│   └── pluma.v1i.yolov8.zip     # dataset anotado (YOLOv8)
+├── notebooks/                   # notebooks do projeto
+├── resultados/
+│   ├── pesos/                   # modelos treinados (best.pt)
+│   └── figuras/                 # figuras de detecção para o relatório
+└── requirements.txt             # dependências do projeto
 ```
