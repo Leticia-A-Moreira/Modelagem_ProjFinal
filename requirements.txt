@@ -1,0 +1,24 @@
+# Dependências do projeto (Pessoa 2: SR, SAM 2 e análise temporal)
+
+# Núcleo (lógica mensurável e testes) — leves
+numpy
+# OpenCV 5.x removeu o importador TensorFlow usado pelo dnn_superres (EDSR .pb);
+# fixado na linha 4.x, que ainda carrega os pesos EDSR_x2.
+opencv-contrib-python==4.10.0.84
+pandas
+scipy
+Pillow
+pytest
+hypothesis
+
+# Modelos pesados (CPU). torch/torchvision via índice oficial de CPU:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+transformers        # SAM 2 (Sam2Model / Sam2Processor)
+ultralytics         # detector YOLO da Pessoa 1
+
+# NB: ultralytics puxa 'opencv-python' (5.x) como dependência, que conflita com o
+# opencv-contrib-python 4.10 exigido pelo dnn_superres. Após instalar ultralytics,
+# reinstale: pip uninstall -y opencv-python opencv-contrib-python &&
+#            pip install opencv-contrib-python==4.10.0.84
