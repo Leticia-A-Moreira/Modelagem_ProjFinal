@@ -79,17 +79,25 @@ def test_prop14_sem_interpolacao_em_lacunas(n, seed):
             det[f] = (float(rng.uniform(0, 100)), float(rng.uniform(0, 100)))
     df = serie_temporal("seq", det)
 
+    frames_ord = sorted(det)
+    pos = {f: i for i, f in enumerate(frames_ord)}
     for _, row in df.iterrows():
         f = int(row["frame"])
         tem_delta = not (pd.isna(row["delta_u"]) and pd.isna(row["delta_v"]))
-        # Só pode haver Δc se f e f+1 existem e ambos têm detecção.
-        proximo_ok = (f + 1 in det) and (det[f + 1] is not None) and (det[f] is not None)
+        # Δc so pode existir se esta entrada tem deteccao e a PROXIMA entrada da
+        # serie (posicao seguinte na ordem) tambem tem deteccao.
+        i = pos[f]
+        prox_existe = i + 1 < len(frames_ord)
+        prox_ok = prox_existe and det[frames_ord[i + 1]] is not None and det[f] is not None
         if tem_delta:
-            assert proximo_ok
+            assert prox_ok
         # Quadro sem detecção nunca tem Δc nem centroide.
         if det[f] is None:
             assert not row["tem_deteccao"]
             assert pd.isna(row["centroide_u"]) and pd.isna(row["centroide_v"])
+            assert pd.isna(row["delta_u"]) and pd.isna(row["delta_v"])
+        # Se a proxima entrada NAO tem deteccao (lacuna), Δc nao atravessa a lacuna.
+        if prox_existe and det[frames_ord[i + 1]] is None:
             assert pd.isna(row["delta_u"]) and pd.isna(row["delta_v"])
 
 
@@ -131,3 +139,23 @@ def test_76_colunas_deslocamento_em_pixels():
     row0 = df[df["frame"] == 0].iloc[0]
     assert row0["delta_u"] == 3.0  # 4 - 1
     assert row0["delta_v"] == 4.0  # 6 - 2
+
+
+# --- Regressão: quadros amostrados com passo fixo devem ter Δc (gráfico vazio) ---
+def test_regressao_quadros_amostrados_com_passo():
+    # Amostragem com passo 15 (como no inventario), todos com deteccao.
+    det = {
+        0: (85.0, 125.0),
+        15: (76.0, 118.0),
+        30: (102.0, 139.0),
+        45: (73.0, 129.0),
+    }
+    df = serie_temporal("seq", det)
+    com_delta = df.dropna(subset=["delta_u", "delta_v"])
+    # As 3 primeiras observacoes tem Δc para a seguinte; a ultima nao.
+    assert len(com_delta) == 3
+    row0 = df[df["frame"] == 0].iloc[0]
+    assert row0["delta_u"] == 76.0 - 85.0
+    assert row0["delta_v"] == 118.0 - 125.0
+    # A ultima observacao nao tem proxima, entao Δc indefinido.
+    assert pd.isna(df[df["frame"] == 45].iloc[0]["delta_u"])
