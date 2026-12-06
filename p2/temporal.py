@@ -87,10 +87,12 @@ def serie_temporal(
     """Monta a série temporal por quadro (Req 6.3, 6.4, 7.2, 7.3).
 
     ``deteccoes_por_quadro`` mapeia número do quadro -> centroide ``(u, v)`` ou ``None``
-    (quadro sem detecção). ``Δc`` só é definido entre dois quadros **consecutivos na
-    ordem dos quadros** que ambos têm detecção; nunca é interpolado através de um quadro
-    sem detecção. Quadros sem detecção aparecem marcados (``tem_deteccao=False``) e sem
-    centroide nem ``Δc``.
+    (quadro sem detecção). ``Δc`` é definido entre duas **observações consecutivas na
+    série** quando ambas têm detecção, mesmo que os quadros estejam amostrados com passo
+    fixo (p.ex. 0, 15, 30...). A lacuna que ``Δc`` nunca atravessa é um quadro **sem
+    detecção**: se a observação seguinte na série não tem centroide, ``Δc`` não é
+    calculado ali (Req 6.3). Quadros sem detecção aparecem marcados
+    (``tem_deteccao=False``) e sem centroide nem ``Δc``.
     """
     frames = sorted(deteccoes_por_quadro)
     linhas = []
@@ -107,13 +109,12 @@ def serie_temporal(
             "delta_u": np.nan,
             "delta_v": np.nan,
         }
-        # Δc definido apenas entre o quadro f e o quadro f+1 (estritamente
-        # consecutivos) quando ambos têm detecção. Um quadro ausente ou sem detecção
-        # entre duas observações é uma lacuna: Δc não atravessa a lacuna (Req 6.3).
+        # Δc entre esta observação e a próxima entrada da série, quando ambas têm
+        # detecção. Se a próxima entrada é um quadro sem detecção (centroide None),
+        # há uma lacuna e Δc não é calculado — não atravessamos a lacuna (Req 6.3).
         if tem and idx + 1 < len(frames):
-            frame_prox = frames[idx + 1]
-            prox = deteccoes_por_quadro[frame_prox]
-            if frame_prox == frame + 1 and prox is not None:
+            prox = deteccoes_por_quadro[frames[idx + 1]]
+            if prox is not None:
                 du, dv = deslocamento(c, prox)
                 linha["delta_u"] = du
                 linha["delta_v"] = dv
