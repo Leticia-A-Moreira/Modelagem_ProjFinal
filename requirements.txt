@@ -1,24 +1,40 @@
-# Dependências do projeto (Pessoa 2: SR, SAM 2 e análise temporal)
+# Dependências diretas do projeto — YOLO, SR, SAM 2, análise temporal e ERA5.
+# Ambiente local de referência: Python 3.12 (notebook p2).
+# Não é um lockfile: versões não registradas nos experimentos não foram inventadas.
 
-# Núcleo (lógica mensurável e testes) — leves
+# Processamento e visualização
 numpy
-# OpenCV 5.x removeu o importador TensorFlow usado pelo dnn_superres (EDSR .pb);
-# fixado na linha 4.x, que ainda carrega os pesos EDSR_x2.
-opencv-contrib-python==4.10.0.84
 pandas
 scipy
 Pillow
+matplotlib
+
+# OpenCV com dnn_superres (EDSR .pb): preservar a versão definida pela Pessoa 2.
+opencv-contrib-python==4.10.0.84
+
+# Modelos de visão computacional
+ultralytics==8.4.228
+transformers>=4.51,<5
+torch
+torchvision
+
+# Dados meteorológicos Copernicus ERA5 / NetCDF
+cdsapi
+xarray
+netCDF4
+
+# Notebooks e testes
+jupyter
+ipykernel
 pytest
 hypothesis
 
-# Modelos pesados (CPU). torch/torchvision via índice oficial de CPU:
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-torch
-torchvision
-transformers        # SAM 2 (Sam2Model / Sam2Processor)
-ultralytics         # detector YOLO da Pessoa 1
-
-# NB: ultralytics puxa 'opencv-python' (5.x) como dependência, que conflita com o
-# opencv-contrib-python 4.10 exigido pelo dnn_superres. Após instalar ultralytics,
-# reinstale: pip uninstall -y opencv-python opencv-contrib-python &&
-#            pip install opencv-contrib-python==4.10.0.84
+# Para CPU, instalar torch/torchvision compatíveis pelo índice oficial:
+# python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Para GPU, usar a instalação apropriada à versão CUDA do ambiente.
+#
+# Ultralytics pode instalar opencv-python, que compartilha o namespace cv2
+# com opencv-contrib-python. Para o EDSR local, seguir a seção Ambiente do README.
+# No Colab, usar um runtime separado para a integração e suas células de instalação.
+# Versões observadas: YOLO Python 3.13.18 / torch 2.14.1+cpu;
+# integração torch 2.14.1+cu130 / cv2 4.14.0.
