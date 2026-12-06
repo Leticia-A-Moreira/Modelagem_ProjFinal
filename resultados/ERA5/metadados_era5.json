@@ -1,0 +1,73 @@
+{
+    "fonte": "Copernicus Climate Data Store",
+    "dataset": "reanalysis-era5-single-levels",
+    "regiao": "Cubatão - SP",
+    "data_referencia": "2020-01-15",
+    "horario_referencia_utc": "2020-01-15T13:00:00",
+    "fuso_horario_local": "America/Sao_Paulo",
+    "coordenadas_observador": {
+        "latitude": -23.8715141,
+        "longitude": -46.4294775
+    },
+    "coordenadas_grade": {
+        "latitude": -23.75,
+        "longitude": -46.5
+    },
+    "distancia_grade_km": 15.298292934848375,
+    "espacamento_grade_graus": 0.25,
+    "alturas_analisadas_m": [
+        10,
+        100
+    ],
+    "metodos_selecao_espacial": [
+        "Vizinho mais próximo",
+        "Interpolação bilinear"
+    ],
+    "convencao_angular": {
+        "referencia": "Norte geográfico",
+        "sentido": "Horário",
+        "direcao_deslocamento": "Destino do vento",
+        "direcao_meteorologica": "Origem do vento"
+    },
+    "parametros_requisicao": {
+        "product_type": [
+            "reanalysis"
+        ],
+        "variable": [
+            "10m_u_component_of_wind",
+            "10m_v_component_of_wind",
+            "100m_u_component_of_wind",
+            "100m_v_component_of_wind"
+        ],
+        "year": [
+            "2020"
+        ],
+        "month": [
+            "01"
+        ],
+        "day": [
+            "15"
+        ],
+        "time": [
+            "12:00",
+            "13:00",
+            "14:00"
+        ],
+        "data_format": "netcdf",
+        "download_format": "unarchived",
+        "area": [
+            -23.5,
+            -46.75,
+            -24,
+            -46
+        ]
+    },
+    "limitacoes": [
+        "Espaçamento espacial da grade ERA5",
+        "Disponibilidade de dados em intervalos horários",
+        "Altura efetiva da pluma desconhecida",
+        "Ausência de validação meteorológica local",
+        "Interpolação não aumenta a resolução física",
+        "Integração com a segmentação ainda pendente"
+    ]
+}
