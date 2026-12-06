@@ -1,0 +1,23 @@
+{
+  "status": "inferência executada; revisão humana necessária",
+  "fonte_vento": "NetCDF ERA5 recalculado",
+  "horario_utc_estimado": "2020-01-15 13:00:00+00:00",
+  "latitude": -23.8715141,
+  "longitude": -46.4294775,
+  "fps": 30.0,
+  "passo": 15,
+  "conf": 0.25,
+  "camera_azimute": null,
+  "camera_fixa_nivelada": false,
+  "conclusao": "Compatibilidade direcional não determinada: faltam observações válidas e/ou orientação confirmada da câmera.",
+  "quadros": 12,
+  "aprovados": [],
+  "validos": 0,
+  "deslocamentos_validos": 0,
+  "model_id": "facebook/sam2-hiera-tiny",
+  "deteccoes": 12,
+  "versoes": {
+    "torch": "2.14.1+cu130",
+    "opencv": "4.14.0"
+  }
+}
