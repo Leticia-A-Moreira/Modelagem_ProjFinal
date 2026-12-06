@@ -23,7 +23,8 @@ Modelagem_ProjFinal/
 │   ├── metadados.json           # ficha do vídeo oficial (fonte, lat/lon, UTC)
 │   ├── inventario_quadros.csv   # lista dos frames extraídos
 │   └── pluma.v1i.yolov8.zip     # dataset anotado (YOLOv8)
-├── notebooks/                   # notebooks do projeto
+├── notebooks/
+│   └── deteccao_yolo_pluma.ipynb     # Pessoa 1: extração, dataset e treino YOLO
 ├── resultados/
 │   ├── pesos/                   # modelos treinados (best.pt)
 │   └── figuras/                 # figuras de detecção para o relatório
