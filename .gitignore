@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+
+# Pesos de modelos (baixados sob demanda; grandes demais para o git)
+resultados/pesos/*.pb
+*.pt
+!resultados/pesos/best.pt
+
+# Artefatos gerados pelo pipeline (ensaios/execuções)
+resultados/ensaio/
+resultados/ensaio_treino1/
+resultados/video_oficial_rpbc/
+
+# Notebooks executados temporariamente
+notebooks/executado_*.ipynb
+
+# Cache do Hugging Face / Ultralytics (quando criado localmente)
+.cache/
