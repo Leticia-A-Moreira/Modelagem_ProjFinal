@@ -1,0 +1,86 @@
+sequencia,papel,arquivo_video,frame,tempo_relativo_s,imagem,rotulo_revisado
+treino_1,treino,videoTREINO1.mp4,0,0.0,projeto_pluma/frames/treino_1_000000.png,False
+treino_1,treino,videoTREINO1.mp4,15,0.4951361386138614,projeto_pluma/frames/treino_1_000015.png,False
+treino_1,treino,videoTREINO1.mp4,30,0.9902722772277228,projeto_pluma/frames/treino_1_000030.png,False
+treino_1,treino,videoTREINO1.mp4,45,1.4854084158415841,projeto_pluma/frames/treino_1_000045.png,False
+treino_1,treino,videoTREINO1.mp4,60,1.9805445544554456,projeto_pluma/frames/treino_1_000060.png,False
+treino_1,treino,videoTREINO1.mp4,75,2.475680693069307,projeto_pluma/frames/treino_1_000075.png,False
+treino_1,treino,videoTREINO1.mp4,90,2.9708168316831682,projeto_pluma/frames/treino_1_000090.png,False
+treino_1,treino,videoTREINO1.mp4,105,3.46595297029703,projeto_pluma/frames/treino_1_000105.png,False
+treino_1,treino,videoTREINO1.mp4,120,3.9610891089108913,projeto_pluma/frames/treino_1_000120.png,False
+treino_1,treino,videoTREINO1.mp4,135,4.456225247524753,projeto_pluma/frames/treino_1_000135.png,False
+treino_1,treino,videoTREINO1.mp4,150,4.951361386138614,projeto_pluma/frames/treino_1_000150.png,False
+treino_1,treino,videoTREINO1.mp4,165,5.446497524752475,projeto_pluma/frames/treino_1_000165.png,False
+treino_1,treino,videoTREINO1.mp4,180,5.9416336633663365,projeto_pluma/frames/treino_1_000180.png,False
+treino_1,treino,videoTREINO1.mp4,195,6.436769801980199,projeto_pluma/frames/treino_1_000195.png,False
+treino_2,treino,videoTREINO2.mp4,0,0.0,projeto_pluma/frames/treino_2_000000.png,False
+treino_2,treino,videoTREINO2.mp4,15,0.5,projeto_pluma/frames/treino_2_000015.png,False
+treino_2,treino,videoTREINO2.mp4,30,1.0,projeto_pluma/frames/treino_2_000030.png,False
+treino_2,treino,videoTREINO2.mp4,45,1.5,projeto_pluma/frames/treino_2_000045.png,False
+treino_2,treino,videoTREINO2.mp4,60,2.0,projeto_pluma/frames/treino_2_000060.png,False
+treino_2,treino,videoTREINO2.mp4,75,2.5,projeto_pluma/frames/treino_2_000075.png,False
+treino_2,treino,videoTREINO2.mp4,90,3.0,projeto_pluma/frames/treino_2_000090.png,False
+treino_2,treino,videoTREINO2.mp4,105,3.5,projeto_pluma/frames/treino_2_000105.png,False
+treino_2,treino,videoTREINO2.mp4,120,4.0,projeto_pluma/frames/treino_2_000120.png,False
+treino_2,treino,videoTREINO2.mp4,135,4.5,projeto_pluma/frames/treino_2_000135.png,False
+treino_2,treino,videoTREINO2.mp4,150,5.0,projeto_pluma/frames/treino_2_000150.png,False
+treino_2,treino,videoTREINO2.mp4,165,5.5,projeto_pluma/frames/treino_2_000165.png,False
+treino_2,treino,videoTREINO2.mp4,180,6.0,projeto_pluma/frames/treino_2_000180.png,False
+treino_2,treino,videoTREINO2.mp4,195,6.5,projeto_pluma/frames/treino_2_000195.png,False
+treino_2,treino,videoTREINO2.mp4,210,7.0,projeto_pluma/frames/treino_2_000210.png,False
+treino_2,treino,videoTREINO2.mp4,225,7.5,projeto_pluma/frames/treino_2_000225.png,False
+treino_2,treino,videoTREINO2.mp4,240,8.0,projeto_pluma/frames/treino_2_000240.png,False
+treino_2,treino,videoTREINO2.mp4,255,8.5,projeto_pluma/frames/treino_2_000255.png,False
+treino_3,treino,videoTREINO3.mp4,0,0.0,projeto_pluma/frames/treino_3_000000.png,False
+treino_3,treino,videoTREINO3.mp4,15,0.5,projeto_pluma/frames/treino_3_000015.png,False
+treino_3,treino,videoTREINO3.mp4,30,1.0,projeto_pluma/frames/treino_3_000030.png,False
+treino_3,treino,videoTREINO3.mp4,45,1.5,projeto_pluma/frames/treino_3_000045.png,False
+treino_3,treino,videoTREINO3.mp4,60,2.0,projeto_pluma/frames/treino_3_000060.png,False
+treino_3,treino,videoTREINO3.mp4,75,2.5,projeto_pluma/frames/treino_3_000075.png,False
+treino_3,treino,videoTREINO3.mp4,90,3.0,projeto_pluma/frames/treino_3_000090.png,False
+treino_3,treino,videoTREINO3.mp4,105,3.5,projeto_pluma/frames/treino_3_000105.png,False
+treino_3,treino,videoTREINO3.mp4,120,4.0,projeto_pluma/frames/treino_3_000120.png,False
+treino_3,treino,videoTREINO3.mp4,135,4.5,projeto_pluma/frames/treino_3_000135.png,False
+treino_3,treino,videoTREINO3.mp4,150,5.0,projeto_pluma/frames/treino_3_000150.png,False
+treino_3,treino,videoTREINO3.mp4,165,5.5,projeto_pluma/frames/treino_3_000165.png,False
+treino_3,treino,videoTREINO3.mp4,180,6.0,projeto_pluma/frames/treino_3_000180.png,False
+treino_3,treino,videoTREINO3.mp4,195,6.5,projeto_pluma/frames/treino_3_000195.png,False
+treino_3,treino,videoTREINO3.mp4,210,7.0,projeto_pluma/frames/treino_3_000210.png,False
+treino_3,treino,videoTREINO3.mp4,225,7.5,projeto_pluma/frames/treino_3_000225.png,False
+treino_3,treino,videoTREINO3.mp4,240,8.0,projeto_pluma/frames/treino_3_000240.png,False
+treino_3,treino,videoTREINO3.mp4,255,8.5,projeto_pluma/frames/treino_3_000255.png,False
+treino_3,treino,videoTREINO3.mp4,270,9.0,projeto_pluma/frames/treino_3_000270.png,False
+treino_3,treino,videoTREINO3.mp4,285,9.5,projeto_pluma/frames/treino_3_000285.png,False
+treino_3,treino,videoTREINO3.mp4,300,10.0,projeto_pluma/frames/treino_3_000300.png,False
+validacao,validacao,videoTREINO4.mp4,0,0.0,projeto_pluma/frames/validacao_000000.png,False
+validacao,validacao,videoTREINO4.mp4,15,0.5,projeto_pluma/frames/validacao_000015.png,False
+validacao,validacao,videoTREINO4.mp4,30,1.0,projeto_pluma/frames/validacao_000030.png,False
+validacao,validacao,videoTREINO4.mp4,45,1.5,projeto_pluma/frames/validacao_000045.png,False
+validacao,validacao,videoTREINO4.mp4,60,2.0,projeto_pluma/frames/validacao_000060.png,False
+validacao,validacao,videoTREINO4.mp4,75,2.5,projeto_pluma/frames/validacao_000075.png,False
+validacao,validacao,videoTREINO4.mp4,90,3.0,projeto_pluma/frames/validacao_000090.png,False
+validacao,validacao,videoTREINO4.mp4,105,3.5,projeto_pluma/frames/validacao_000105.png,False
+validacao,validacao,videoTREINO4.mp4,120,4.0,projeto_pluma/frames/validacao_000120.png,False
+validacao,validacao,videoTREINO4.mp4,135,4.5,projeto_pluma/frames/validacao_000135.png,False
+validacao,validacao,videoTREINO4.mp4,150,5.0,projeto_pluma/frames/validacao_000150.png,False
+validacao,validacao,videoTREINO4.mp4,165,5.5,projeto_pluma/frames/validacao_000165.png,False
+validacao,validacao,videoTREINO4.mp4,180,6.0,projeto_pluma/frames/validacao_000180.png,False
+validacao,validacao,videoTREINO4.mp4,195,6.5,projeto_pluma/frames/validacao_000195.png,False
+validacao,validacao,videoTREINO4.mp4,210,7.0,projeto_pluma/frames/validacao_000210.png,False
+validacao,validacao,videoTREINO4.mp4,225,7.5,projeto_pluma/frames/validacao_000225.png,False
+validacao,validacao,videoTREINO4.mp4,240,8.0,projeto_pluma/frames/validacao_000240.png,False
+validacao,validacao,videoTREINO4.mp4,255,8.5,projeto_pluma/frames/validacao_000255.png,False
+validacao,validacao,videoTREINO4.mp4,270,9.0,projeto_pluma/frames/validacao_000270.png,False
+validacao,validacao,videoTREINO4.mp4,285,9.5,projeto_pluma/frames/validacao_000285.png,False
+oficial_rpbc,teste,Video OFC.mp4,0,0.0,projeto_pluma/frames/oficial_rpbc_000000.png,False
+oficial_rpbc,teste,Video OFC.mp4,15,0.5,projeto_pluma/frames/oficial_rpbc_000015.png,False
+oficial_rpbc,teste,Video OFC.mp4,30,1.0,projeto_pluma/frames/oficial_rpbc_000030.png,False
+oficial_rpbc,teste,Video OFC.mp4,45,1.5,projeto_pluma/frames/oficial_rpbc_000045.png,False
+oficial_rpbc,teste,Video OFC.mp4,60,2.0,projeto_pluma/frames/oficial_rpbc_000060.png,False
+oficial_rpbc,teste,Video OFC.mp4,75,2.5,projeto_pluma/frames/oficial_rpbc_000075.png,False
+oficial_rpbc,teste,Video OFC.mp4,90,3.0,projeto_pluma/frames/oficial_rpbc_000090.png,False
+oficial_rpbc,teste,Video OFC.mp4,105,3.5,projeto_pluma/frames/oficial_rpbc_000105.png,False
+oficial_rpbc,teste,Video OFC.mp4,120,4.0,projeto_pluma/frames/oficial_rpbc_000120.png,False
+oficial_rpbc,teste,Video OFC.mp4,135,4.5,projeto_pluma/frames/oficial_rpbc_000135.png,False
+oficial_rpbc,teste,Video OFC.mp4,150,5.0,projeto_pluma/frames/oficial_rpbc_000150.png,False
+oficial_rpbc,teste,Video OFC.mp4,165,5.5,projeto_pluma/frames/oficial_rpbc_000165.png,False
