@@ -19,14 +19,25 @@ integração com dados meteorológicos do Copernicus ERA5.
 ```
 Modelagem_ProjFinal/
 ├── dados/
-│   ├── videos/                  # vídeos: oficial, treino/validação e negativo
-│   ├── metadados.json           # ficha do vídeo oficial (fonte, lat/lon, UTC)
-│   ├── inventario_quadros.csv   # lista dos frames extraídos
-│   └── pluma.v1i.yolov8.zip     # dataset anotado (YOLOv8)
+│   ├── videos/                       # vídeos: oficial, treino/validação e negativo
+│   ├── ERA5/                         # dados de vento do ERA5 (.nc)
+│   ├── metadados.json                # ficha do vídeo oficial (fonte, lat/lon, UTC)
+│   ├── inventario_quadros.csv        # lista dos frames extraídos
+│   └── pluma.v1i.yolov8.zip          # dataset anotado (YOLOv8)
 ├── notebooks/
-│   └── deteccao_yolo_pluma.ipynb     # Pessoa 1: extração, dataset e treino YOLO
+│   ├── deteccao_yolo_pluma.ipynb         # Pessoa 1: dados e treino YOLO
+│   ├── sr_sam2_temporal_pluma.ipynb      # Pessoa 2: super-resolução, SAM 2, temporal
+│   ├── analise_era5.ipynb                # Pessoa 3: análise ERA5
+│   └── Integracao_ERA5_Pluma_v2.ipynb    # Pessoa 3: integração ERA5 + visual
+├── p2/                               # Pessoa 2: módulos (preproc, SR, SAM, temporal)
+├── scripts/                          # scripts de verificação/checkpoints
+├── tests/                            # testes automatizados
 ├── resultados/
-│   ├── pesos/                   # modelos treinados (best.pt)
-│   └── figuras/                 # figuras de detecção para o relatório
-└── requirements.txt             # dependências do projeto
+│   ├── pesos/                        # modelos YOLO treinados (best.pt)
+│   ├── figuras/                      # figuras de detecção (YOLO)
+│   ├── ERA5/                         # saídas meteorológicas (figuras e CSVs)
+│   └── integracao/                   # integração visual + temporal (frames, CSVs)
+├── requirements.txt                  # dependências do projeto
+└── pytest.ini                        # configuração dos testes
+
 ```
