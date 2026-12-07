@@ -43,3 +43,11 @@ Modelagem_ProjFinal/
 └── pytest.ini                     # configuração dos testes
 
 ```
+
+---
+
+## Apresentação do projeto
+
+[![Apresentação do projeto](https://img.youtube.com/vi/ID_DO_VIDEO/hqdefault.jpg)]([https://youtu.be/X-Qhn8vSp88])
+
+*Clique na imagem para assistir à apresentação completa.*
