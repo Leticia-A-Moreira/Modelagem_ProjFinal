@@ -32,12 +32,14 @@ Modelagem_ProjFinal/
 ├── p2/                               # Pessoa 2: módulos (preproc, SR, SAM, temporal)
 ├── scripts/                          # scripts de verificação/checkpoints
 ├── tests/                            # testes automatizados
+├── relatorio/
+│   └── relatorio.pdf            # relatório explicando o projeto
 ├── resultados/
 │   ├── pesos/                        # modelos YOLO treinados (best.pt)
 │   ├── figuras/                      # figuras de detecção (YOLO)
 │   ├── ERA5/                         # saídas meteorológicas (figuras e CSVs)
 │   └── integracao/                   # integração visual + temporal (frames, CSVs)
-├── requirements.txt                  # dependências do projeto
-└── pytest.ini                        # configuração dos testes
+├── requirements.txt               # dependências do projeto
+└── pytest.ini                     # configuração dos testes
 
 ```
