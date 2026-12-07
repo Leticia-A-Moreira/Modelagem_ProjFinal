@@ -46,8 +46,10 @@ Modelagem_ProjFinal/
 
 ---
 
-## Apresentação do projeto
+## Apresentação em vídeo
 
-[![Apresentação do projeto](https://img.youtube.com/vi/ID_DO_VIDEO/hqdefault.jpg)]([https://youtu.be/X-Qhn8vSp88])
+Apresentação do projeto final da disciplina de Modelagem Computacional — ICT/UNIFESP, abordando a metodologia, os resultados e as conclusões do trabalho.
+
+[![Apresentação do projeto](https://img.youtube.com/vi/X-Qhn8vSp88/hqdefault.jpg)](https://youtu.be/X-Qhn8vSp88)
 
 *Clique na imagem para assistir à apresentação completa.*
